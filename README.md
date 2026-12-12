@@ -45,9 +45,38 @@ Monolithic-3D-JSCAN-Architecture-IC/
 ![Result](IMAGES/JSCAN_ARC.jpg)
 ![Result](IMAGES/1.png)
 
-## ✨ Results
+## 🧠 Proposed RL Architecture
 
-![Result](IMAGES/RESULT.png)
+<p align="center">
+  <img src="IMAGES/6.png" alt="Proposed Neural MARL Architecture" width="850">
+  <br>
+  <em>Fig. 4: Proposed Neural MARL Architecture</em>
+</p>
+
+## 📊 Results
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="IMAGES/2.png" alt="Routing wire length and congestion" width="420">
+      <br><sub><b>Fig. 5:</b> Normalized routing wire length and congestion</sub>
+    </td>
+    <td align="center">
+      <img src="IMAGES/3.png" alt="Test-time reduction" width="420">
+      <br><sub><b>Fig. 6:</b> Test-time reduction of 3D JSCAN over PRAS &amp; MSS</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="IMAGES/4.png" alt="Evaluation curves" width="420">
+      <br><sub><b>Fig. 7:</b> Evaluation curves: congestion, test power, DRVs, wire length</sub>
+    </td>
+    <td align="center">
+      <img src="IMAGES/5.png" alt="Average toggle" width="420">
+      <br><sub><b>Fig. 8:</b> Avg toggle, MSS vs. 3D JSCAN</sub>
+    </td>
+  </tr>
+</table>
 ## Ubuntu
 ### 1. Setup Design
 ```bash
