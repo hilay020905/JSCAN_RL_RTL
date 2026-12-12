@@ -1,11 +1,5 @@
 # Monolithic 3D JSCAN Architecture for 3-Tier IC Testing
 
-![License](https://img.shields.io/badge/License-MIT-yellow.svg)
-![PDK](https://img.shields.io/badge/PDK-Sky130A-blue)
-![Flow](https://img.shields.io/badge/Flow-OpenLane-FF6B00)
-![RL](https://img.shields.io/badge/Optimized-PPO_RL-green)
-![3D-IC](https://img.shields.io/badge/Tech-Monolithic_3D-8A2BE2)
-
 **Complete RTL-to-GDS Monolithic 3D Joint Scan Architecture (JSCAN) with PPO Reinforcement Learning for ultra-low routing congestion and power optimisation.**
 
 ## ✨ Project Highlights
