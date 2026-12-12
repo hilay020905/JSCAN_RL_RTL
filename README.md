@@ -43,7 +43,7 @@ Monolithic-3D-JSCAN-Architecture-IC/
 - Supports at-speed testing with shift/capture control
   
 ![Result](IMAGES/JSCAN_ARC.jpg)
-![Result](IMAGES/JSCAN.png)
+![Result](IMAGES/1.png)
 
 ## 🧠 Proposed RL Architecture
 
