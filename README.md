@@ -2,6 +2,20 @@
 
 **Complete RTL-to-GDS Monolithic 3D Joint Scan Architecture (JSCAN) with PPO Reinforcement Learning for ultra-low routing congestion and power optimisation.**
 
+## 📌 Cite this paper
+
+```bibtex
+@INPROCEEDINGS{11646528,
+  author={Patel, Hilay and Kalra, Naman and Tudu, Jaynarayan T.},
+  booktitle={2026 IEEE 10th International Test Conference India (ITC India)}, 
+  title={RL-Driven 3D Clustering of Jscan Architecture with Routing and Area Optimization in Chiplet Sip}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={1-6},
+  doi={10.1109/ITCIndia70344.2026.11646528}}
+```
+
 ## ✨ Project Highlights
 
 - **3-Tier Monolithic 3D JSCAN** with SAS, RAS, and scan modes
