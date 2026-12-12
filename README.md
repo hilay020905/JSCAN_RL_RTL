@@ -16,15 +16,6 @@
   doi={10.1109/ITCIndia70344.2026.11646528}}
 ```
 
-## ✨ Project Highlights
-
-- **3-Tier Monolithic 3D JSCAN** with SAS, RAS, and scan modes
-- Global Test Controller (GTC) dynamically cycles tiers, modes, columns
-- Per-tier MISR for fault signature aggregation → single `fault_flag`
-- Full OpenLane flow on **Sky130A** PDK (DRC/LVS clean)
-- **PPO RL agent** automatically tunes density, die area, core utilization & routing adjustments
-- **Up to 39.66% reduction** in maximum routing congestion vs default flow
-
 ## 📁 Repository Structure
 ```text
 Monolithic-3D-JSCAN-Architecture-IC/
@@ -41,7 +32,7 @@ Monolithic-3D-JSCAN-Architecture-IC/
 │   └── reports/                  # Congestion, timing, DRC reports
 ├── IMAGES/                       # Images
 ├── RL/                           # Reinforcement Learning MODELs 
-├── 3D_JSCAN_V2                   # Contains results from Cadence
+├── 3D_JSCAN_V2.zip               # Contains results from Cadence
 └── README.md
 ```
 ## 🏗️ Openlane flow 
