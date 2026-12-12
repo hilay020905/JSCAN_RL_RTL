@@ -42,8 +42,7 @@ Monolithic-3D-JSCAN-Architecture-IC/
 - Built-in MISR on every tier
 - Supports at-speed testing with shift/capture control
   
-![Result](IMAGES/JSCAN_ARC.jpg)
-![Result](IMAGES/1.png)
+
 
 ## 🧠 Proposed RL Architecture
 
