@@ -43,7 +43,7 @@ Monolithic-3D-JSCAN-Architecture-IC/
 - Supports at-speed testing with shift/capture control
   
 ![Result](IMAGES/JSCAN_ARC.jpg)
-![Result](IMAGES/1.png)
+![Result](IMAGES/JSCAN.png)
 
 ## 🧠 Proposed RL Architecture
 
@@ -77,6 +77,7 @@ Monolithic-3D-JSCAN-Architecture-IC/
     </td>
   </tr>
 </table>
+
 ## Ubuntu
 ### 1. Setup Design
 ```bash
